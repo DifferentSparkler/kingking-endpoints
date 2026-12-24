@@ -16,9 +16,9 @@
    "tag": "chain-TW",
    "outbounds": [
     "auto",
-    "hysteria2-1828372303",
-    "hysteria2-1853331426",
-    "trojan-2176615574"
+    "hysteria2-2178810325",
+    "hysteria2-1827534250",
+    "hysteria2-1853331609"
    ],
    "default": "auto"
   },
@@ -26,9 +26,9 @@
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "hysteria2-1828372303",
-    "hysteria2-1853331426",
-    "trojan-2176615574"
+    "hysteria2-2178810325",
+    "hysteria2-1827534250",
+    "hysteria2-1853331609"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "10m",
@@ -36,21 +36,9 @@
   },
   {
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-   "server": "vpn-tw-002.fastervpn.world",
-   "server_port": 443,
-   "tag": "hysteria2-1828372303",
-   "tls": {
-    "enabled": true,
-    "insecure": true,
-    "server_name": "vpn-tw-002.fastervpn.world"
-   },
-   "type": "hysteria2"
-  },
-  {
-   "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
    "server": "103.115.109.49",
    "server_port": 443,
-   "tag": "hysteria2-1853331426",
+   "tag": "hysteria2-2178810325",
    "tls": {
     "enabled": true,
     "insecure": true
@@ -58,16 +46,28 @@
    "type": "hysteria2"
   },
   {
-   "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-   "server": "iikk.j7qe.47mb.a.rros.cc",
-   "server_port": 9444,
-   "tag": "trojan-2176615574",
+   "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+   "server": "vpn-tw-002.fastervpn.world",
+   "server_port": 443,
+   "tag": "hysteria2-1827534250",
    "tls": {
     "enabled": true,
     "insecure": true,
-    "server_name": "iikk.j7qe.47mb.a.rros.cc"
+    "server_name": "127.0.0.1"
    },
-   "type": "trojan"
+   "type": "hysteria2"
+  },
+  {
+   "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+   "server": "160.187.100.109",
+   "server_port": 443,
+   "tag": "hysteria2-1853331609",
+   "tls": {
+    "enabled": true,
+    "insecure": true,
+    "server_name": "160.187.100.109"
+   },
+   "type": "hysteria2"
   },
   {
    "type": "direct",

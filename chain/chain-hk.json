@@ -16,19 +16,19 @@
    "tag": "chain-HK",
    "outbounds": [
     "auto",
-    "hysteria2-2170929258",
-    "hysteria2-2170929264",
-    "vless-2183558611",
-    "vless-2171045272",
-    "vmess-2173714627",
-    "vmess-2178360042",
-    "vmess-2177807956",
-    "vmess-2168967984",
-    "vmess-2169334971",
-    "trojan-2158904182",
-    "hysteria2-2214764902",
+    "hysteria2-2170929255",
+    "hysteria2-2173262774",
     "shadowsocks-2170448619",
-    "trojan-2144721734"
+    "vless-2180983938",
+    "vless-2181821095",
+    "vmess-2170194628",
+    "vmess-2176188981",
+    "vmess-2181617121",
+    "vmess-2171702361",
+    "vmess-2174731119",
+    "shadowsocks-2179486683",
+    "trojan-2158904182",
+    "vless-2155457302"
    ],
    "default": "auto"
   },
@@ -36,19 +36,19 @@
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "hysteria2-2170929258",
-    "hysteria2-2170929264",
-    "vless-2183558611",
-    "vless-2171045272",
-    "vmess-2173714627",
-    "vmess-2178360042",
-    "vmess-2177807956",
-    "vmess-2168967984",
-    "vmess-2169334971",
-    "trojan-2158904182",
-    "hysteria2-2214764902",
+    "hysteria2-2170929255",
+    "hysteria2-2173262774",
     "shadowsocks-2170448619",
-    "trojan-2144721734"
+    "vless-2180983938",
+    "vless-2181821095",
+    "vmess-2170194628",
+    "vmess-2176188981",
+    "vmess-2181617121",
+    "vmess-2171702361",
+    "vmess-2174731119",
+    "shadowsocks-2179486683",
+    "trojan-2158904182",
+    "vless-2155457302"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "10m",
@@ -58,7 +58,7 @@
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
    "server": "202.146.222.29",
    "server_port": 443,
-   "tag": "hysteria2-2170929258",
+   "tag": "hysteria2-2170929255",
    "tls": {
     "enabled": true,
     "insecure": true
@@ -69,7 +69,7 @@
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
    "server": "202.146.222.89",
    "server_port": 443,
-   "tag": "hysteria2-2170929264",
+   "tag": "hysteria2-2173262774",
    "tls": {
     "enabled": true,
     "insecure": true
@@ -77,10 +77,18 @@
    "type": "hysteria2"
   },
   {
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "server": "151.247.44.9",
+   "server_port": 19999,
+   "tag": "shadowsocks-2170448619",
+   "type": "shadowsocks"
+  },
+  {
    "flow": "xtls-rprx-vision",
-   "server": "151.247.44.16",
+   "server": "151.247.44.7",
    "server_port": 52014,
-   "tag": "vless-2183558611",
+   "tag": "vless-2180983938",
    "tls": {
     "enabled": true,
     "insecure": false,
@@ -92,7 +100,7 @@
     "server_name": "cloudflare.com",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "firefox"
     }
    },
    "type": "vless",
@@ -100,9 +108,9 @@
   },
   {
    "flow": "xtls-rprx-vision",
-   "server": "151.247.44.7",
+   "server": "151.247.44.16",
    "server_port": 52014,
-   "tag": "vless-2171045272",
+   "tag": "vless-2181821095",
    "tls": {
     "enabled": true,
     "insecure": false,
@@ -114,7 +122,7 @@
     "server_name": "cloudflare.com",
     "utls": {
      "enabled": true,
-     "fingerprint": "random"
+     "fingerprint": "firefox"
     }
    },
    "type": "vless",
@@ -125,35 +133,7 @@
    "security": "auto",
    "server": "151.247.44.17",
    "server_port": 1270,
-   "tag": "vmess-2173714627",
-   "tls": {
-    "enabled": true,
-    "insecure": false,
-    "server_name": "xmfhlpy.com"
-   },
-   "type": "vmess",
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-  },
-  {
-   "alter_id": 0,
-   "security": "auto",
-   "server": "87.83.171.8",
-   "server_port": 1270,
-   "tag": "vmess-2178360042",
-   "tls": {
-    "enabled": true,
-    "insecure": false,
-    "server_name": "xmfhlpy.com"
-   },
-   "type": "vmess",
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-  },
-  {
-   "alter_id": 0,
-   "security": "auto",
-   "server": "151.247.44.15",
-   "server_port": 11371,
-   "tag": "vmess-2177807956",
+   "tag": "vmess-2170194628",
    "tls": {
     "enabled": true,
     "insecure": false,
@@ -167,10 +147,24 @@
    "security": "auto",
    "server": "151.247.44.8",
    "server_port": 1270,
-   "tag": "vmess-2168967984",
+   "tag": "vmess-2176188981",
    "tls": {
     "enabled": true,
-    "insecure": true,
+    "insecure": false,
+    "server_name": "xmfhlpy.com"
+   },
+   "type": "vmess",
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  },
+  {
+   "alter_id": 0,
+   "security": "auto",
+   "server": "151.247.44.15",
+   "server_port": 11371,
+   "tag": "vmess-2181617121",
+   "tls": {
+    "enabled": true,
+    "insecure": false,
     "server_name": "xmfhlpy.com"
    },
    "type": "vmess",
@@ -181,7 +175,7 @@
    "security": "auto",
    "server": "151.247.44.6",
    "server_port": 11371,
-   "tag": "vmess-2169334971",
+   "tag": "vmess-2171702361",
    "tls": {
     "enabled": true,
     "insecure": false,
@@ -189,6 +183,28 @@
    },
    "type": "vmess",
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  },
+  {
+   "alter_id": 0,
+   "security": "auto",
+   "server": "87.83.171.8",
+   "server_port": 1270,
+   "tag": "vmess-2174731119",
+   "tls": {
+    "enabled": true,
+    "insecure": false,
+    "server_name": "xmfhlpy.com"
+   },
+   "type": "vmess",
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  },
+  {
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "server": "151.247.44.18",
+   "server_port": 19999,
+   "tag": "shadowsocks-2179486683",
+   "type": "shadowsocks"
   },
   {
    "password": "UX82473651",
@@ -207,36 +223,16 @@
    "type": "trojan"
   },
   {
-   "password": "c877423b-e4de-4dfc-a256-58fb77d3e0bf",
-   "server": "103.73.67.112",
-   "server_port": 8402,
-   "tag": "hysteria2-2214764902",
-   "tls": {
-    "enabled": true,
-    "insecure": true,
-    "server_name": "103.73.67.112"
-   },
-   "type": "hysteria2"
-  },
-  {
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-   "server": "151.247.44.9",
-   "server_port": 19999,
-   "tag": "shadowsocks-2170448619",
-   "type": "shadowsocks"
-  },
-  {
-   "password": "UX82473651",
-   "server": "peaceful-lamprey.otter826.click",
+   "server": "91.199.84.134",
    "server_port": 443,
-   "tag": "trojan-2144721734",
+   "tag": "vless-2155457302",
    "tls": {
     "enabled": true,
     "insecure": true,
-    "server_name": "peaceful-lamprey.otter826.click"
+    "server_name": "ekb.eg"
    },
-   "type": "trojan"
+   "type": "vless",
+   "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
   },
   {
    "type": "direct",
