@@ -16,8 +16,8 @@
    "tag": "chain-TW",
    "outbounds": [
     "auto",
-    "hysteria2-2175266119",
-    "hysteria2-1828372344"
+    "hysteria2-1828371338",
+    "hysteria2-1828372303"
    ],
    "default": "auto"
   },
@@ -25,8 +25,8 @@
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "hysteria2-2175266119",
-    "hysteria2-1828372344"
+    "hysteria2-1828371338",
+    "hysteria2-1828372303"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "10m",
@@ -36,7 +36,7 @@
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
    "server": "103.115.109.49",
    "server_port": 443,
-   "tag": "hysteria2-2175266119",
+   "tag": "hysteria2-1828371338",
    "tls": {
     "enabled": true,
     "insecure": true
@@ -47,11 +47,11 @@
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
    "server": "vpn-tw-002.fastervpn.world",
    "server_port": 443,
-   "tag": "hysteria2-1828372344",
+   "tag": "hysteria2-1828372303",
    "tls": {
     "enabled": true,
     "insecure": true,
-    "server_name": "vk.com"
+    "server_name": "vpn-tw-002.fastervpn.world"
    },
    "type": "hysteria2"
   },
