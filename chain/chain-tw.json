@@ -16,9 +16,8 @@
    "tag": "chain-TW",
    "outbounds": [
     "auto",
-    "hysteria2-1853331426",
     "hysteria2-2076273625",
-    "hysteria2-1828371613"
+    "hysteria2-2076273602"
    ],
    "default": "auto"
   },
@@ -26,24 +25,12 @@
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "hysteria2-1853331426",
     "hysteria2-2076273625",
-    "hysteria2-1828371613"
+    "hysteria2-2076273602"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "10m",
    "tolerance": 50
-  },
-  {
-   "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-   "server": "103.115.109.49",
-   "server_port": 443,
-   "tag": "hysteria2-1853331426",
-   "tls": {
-    "enabled": true,
-    "insecure": true
-   },
-   "type": "hysteria2"
   },
   {
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
@@ -59,13 +46,12 @@
   },
   {
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-   "server": "160.187.100.109",
+   "server": "103.115.109.49",
    "server_port": 443,
-   "tag": "hysteria2-1828371613",
+   "tag": "hysteria2-2076273602",
    "tls": {
     "enabled": true,
-    "insecure": true,
-    "server_name": "160.187.100.109"
+    "insecure": true
    },
    "type": "hysteria2"
   },
