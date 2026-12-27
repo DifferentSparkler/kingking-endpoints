@@ -16,9 +16,11 @@
    "tag": "chain-TW",
    "outbounds": [
     "auto",
-    "hysteria2-1828372303",
     "hysteria2-1828374855",
-    "hysteria2-1828371613"
+    "hysteria2-1854059937",
+    "hysteria2-1853331609",
+    "hysteria2-2221436372",
+    "trojan-2213549175"
    ],
    "default": "auto"
   },
@@ -26,25 +28,15 @@
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "hysteria2-1828372303",
     "hysteria2-1828374855",
-    "hysteria2-1828371613"
+    "hysteria2-1854059937",
+    "hysteria2-1853331609",
+    "hysteria2-2221436372",
+    "trojan-2213549175"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "10m",
    "tolerance": 50
-  },
-  {
-   "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-   "server": "vpn-tw-002.fastervpn.world",
-   "server_port": 443,
-   "tag": "hysteria2-1828372303",
-   "tls": {
-    "enabled": true,
-    "insecure": true,
-    "server_name": "vpn-tw-002.fastervpn.world"
-   },
-   "type": "hysteria2"
   },
   {
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
@@ -60,15 +52,51 @@
   },
   {
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+   "server": "vpn-tw-002.fastervpn.world",
+   "server_port": 443,
+   "tag": "hysteria2-1854059937",
+   "tls": {
+    "enabled": true,
+    "insecure": true,
+    "server_name": "www.bing.com"
+   },
+   "type": "hysteria2"
+  },
+  {
+   "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
    "server": "160.187.100.109",
    "server_port": 443,
-   "tag": "hysteria2-1828371613",
+   "tag": "hysteria2-1853331609",
    "tls": {
     "enabled": true,
     "insecure": true,
     "server_name": "160.187.100.109"
    },
    "type": "hysteria2"
+  },
+  {
+   "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+   "server": "151.242.189.247",
+   "server_port": 2443,
+   "tag": "hysteria2-2221436372",
+   "tls": {
+    "enabled": true,
+    "insecure": false,
+    "server_name": "tw2.freeguard.org"
+   },
+   "type": "hysteria2"
+  },
+  {
+   "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+   "server": "iikk.j7qe.47mb.a.rros.cc",
+   "server_port": 9444,
+   "tag": "trojan-2213549175",
+   "tls": {
+    "enabled": true,
+    "insecure": true,
+    "server_name": "iikk.j7qe.47mb.a.rros.cc"
+   },
+   "type": "trojan"
   },
   {
    "type": "direct",
