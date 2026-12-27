@@ -16,10 +16,9 @@
    "tag": "chain-TW",
    "outbounds": [
     "auto",
-    "hysteria2-1853489128",
-    "trojan-2213549175",
+    "hysteria2-1827145791",
     "vless-2074021712",
-    "hysteria2-2060961657"
+    "trojan-2213549175"
    ],
    "default": "auto"
   },
@@ -27,10 +26,9 @@
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "hysteria2-1853489128",
-    "trojan-2213549175",
+    "hysteria2-1827145791",
     "vless-2074021712",
-    "hysteria2-2060961657"
+    "trojan-2213549175"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "10m",
@@ -40,25 +38,13 @@
    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
    "server": "vpn-tw-002.fastervpn.world",
    "server_port": 443,
-   "tag": "hysteria2-1853489128",
+   "tag": "hysteria2-1827145791",
    "tls": {
     "enabled": true,
     "insecure": true,
-    "server_name": "vpn-tw-002.fastervpn.world"
+    "server_name": "whatsapp.com"
    },
    "type": "hysteria2"
-  },
-  {
-   "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-   "server": "iikk.j7qe.47mb.a.rros.cc",
-   "server_port": 9444,
-   "tag": "trojan-2213549175",
-   "tls": {
-    "enabled": true,
-    "insecure": true,
-    "server_name": "iikk.j7qe.47mb.a.rros.cc"
-   },
-   "type": "trojan"
   },
   {
    "server": "156.245.236.104",
@@ -72,15 +58,16 @@
    "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673"
   },
   {
-   "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-   "server": "103.115.109.49",
-   "server_port": 443,
-   "tag": "hysteria2-2060961657",
+   "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+   "server": "iikk.j7qe.47mb.a.rros.cc",
+   "server_port": 9444,
+   "tag": "trojan-2213549175",
    "tls": {
     "enabled": true,
-    "insecure": true
+    "insecure": true,
+    "server_name": "iikk.j7qe.47mb.a.rros.cc"
    },
-   "type": "hysteria2"
+   "type": "trojan"
   },
   {
    "type": "direct",
